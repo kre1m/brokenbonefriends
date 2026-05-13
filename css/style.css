@@ -133,7 +133,7 @@ button {
   background: var(--black);
   color: var(--white);
   font-family: var(--font-mono);
-  font-size: 16px;
+  font-size: 28px;
   font-weight: 700;
   letter-spacing: 0.12em;
   padding: 18px 32px;
@@ -171,6 +171,8 @@ button {
   object-fit: cover;
   object-position: center top;
 }
+
+.hero-bg-mobile { display: none; }
 
 /* Ticker */
 .ticker-wrap {
@@ -886,6 +888,9 @@ button {
 
 /* ---------- RESPONSIVE ---------- */
 @media (max-width: 768px) {
+  .hero-bg-desktop { display: none; }
+  .hero-bg-mobile  { display: block; }
+
   .hero-photo {
     width: 100%;
     opacity: 0.35;
@@ -895,8 +900,26 @@ button {
     left: 24px;
   }
 
+  .hero-title {
+    align-items: center;
+    text-align: center;
+  }
+  
   .shop-header {
     padding: 14px 20px;
+  }
+
+  .btn-shop {
+    align-items: center;
+    text-align: center;
+    position: relative;
+    margin: 0px 50px;
+  }
+
+  .modal-close {
+    top: -5px;
+    right: 2px;
+    font-size: 30px;
   }
 
   .category-bar {
@@ -913,10 +936,6 @@ button {
     grid-template-columns: 1fr;
   }
 
-  .modal {
-    padding: 24px 20px;
-  }
-
   .shop-footer {
     grid-template-columns: 1fr;
     padding: 32px 24px;
@@ -926,5 +945,19 @@ button {
   .cart-sidebar {
     width: 100%;
     max-width: 100%;
+  }
+
+  .footer-brand {
+    text-align: center;
+  }
+
+  .footer-contacts {
+    text-align: center;
+    position: relative;
+    margin: auto;
+  }
+
+  .footer-about {
+    text-align: center;
   }
 }
